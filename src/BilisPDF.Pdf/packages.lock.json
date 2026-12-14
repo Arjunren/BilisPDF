@@ -4,12 +4,18 @@
     "net10.0-windows7.0": {
       "PDFsharp-GDI": {
         "type": "Direct",
-        "requested": "[6.2.4, )",
-        "resolved": "6.2.4",
-        "contentHash": "uFISTR77hAJP8g7B9VX3yg38+9GiblcO3eEjkI9cQaPodE/wElqbvpuZNmo9exIW9aZnYFW51z7zjizqt/aEtA==",
+        "requested": "[6.5.1, )",
+        "resolved": "6.5.1",
+        "contentHash": "Sdxh+1MgYFt1DDZGHjYsuvT4eN74tpHU7cd9han89/LqckBG28W8fNuhsAYUBYMfpaHmICM77Dx1EXt1HV7aeA==",
         "dependencies": {
-          "Microsoft.Extensions.Logging.Abstractions": "8.0.3"
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
+          "empira.License": "7.0.0"
         }
+      },
+      "empira.License": {
+        "type": "Transitive",
+        "resolved": "7.0.0",
+        "contentHash": "2jIKI2POPgf0LU7whschdoB2XCicGIbMBIxRdKCCMWC+4cMSRvuJBHSJhEA++G2gaz2jf3YbNkn9f0/lHM1d7Q=="
       },
       "Microsoft.Extensions.DependencyInjection.Abstractions": {
         "type": "Transitive",
